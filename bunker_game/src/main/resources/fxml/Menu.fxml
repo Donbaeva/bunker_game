@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+
+<AnchorPane id="AnchorPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="335.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/23.0.1" fx:controller="com.bunker_game.MenuController">
+   <children>
+      <Pane prefHeight="600.0" prefWidth="335.0">
+         <children>
+            <Text layoutX="84.0" layoutY="199.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Number of players:" wrappingWidth="167.17620849609375">
+               <font>
+                  <Font name="Verdana" size="17.0" />
+               </font>
+            </Text>
+            <Text layoutX="26.0" layoutY="331.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Game mode:" wrappingWidth="167.17620849609375">
+               <font>
+                  <Font name="Verdana" size="17.0" />
+               </font>
+            </Text>
+            <Text layoutX="84.0" layoutY="582.0" strokeType="OUTSIDE" strokeWidth="0.0" text="game rules" wrappingWidth="167.17620849609375">
+               <font>
+                  <Font name="Verdana" size="17.0" />
+               </font>
+            </Text>
+         </children>
+      </Pane>
+   </children>
+</AnchorPane>
